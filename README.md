@@ -40,7 +40,7 @@
 
 <p align="center">
   <a href="https://music.youtube.com/watch?v=W_KYvfr3byE">
-    <img src="./song-card.svg" alt="on repeat" width="495"/>
+    <img src="./song-card.svg?v=2" alt="on repeat: TO ENDURE by Bin Idris" width="495"/>
   </a>
 </p>
 
