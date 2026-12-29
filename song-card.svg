@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="160" viewBox="0 0 495 160" role="img" aria-label="Song card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF5F9"/>
+      <stop offset="1" stop-color="#FCE7F3"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DB2777"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <clipPath id="cdClip"><circle cx="82" cy="80" r="54"/></clipPath>
+    <style>
+      .cd { transform-origin: 82px 80px; animation: spin 6s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .bar { transform-box: fill-box; transform-origin: bottom; animation: eq 0.9s ease-in-out infinite alternate; }
+      .b2 { animation-duration: 0.7s; animation-delay: 0.15s; }
+      .b3 { animation-duration: 1.1s; animation-delay: 0.3s; }
+      .b4 { animation-duration: 0.8s; animation-delay: 0.45s; }
+      @keyframes eq { from { transform: scaleY(0.35); } to { transform: scaleY(1); } }
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="493" height="158" rx="18" fill="url(#bg)" stroke="#F9A8D4" stroke-width="1.5"/>
+
+  <!-- spinning CD: album cover goes here, clipped to a circle -->
+  <g class="cd">
+    <circle cx="82" cy="80" r="54" fill="#24101E"/>
+    <circle cx="82" cy="80" r="47" fill="none" stroke="#F472B6" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="82" cy="80" r="39" fill="none" stroke="#F472B6" stroke-opacity="0.25" stroke-width="1.5"/>
+    <circle cx="82" cy="80" r="31" fill="none" stroke="#F472B6" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M 82 26 A 54 54 0 0 1 128 55" fill="none" stroke="#FBCFE8" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="82" cy="80" r="20" fill="url(#pink)"/>
+    <circle cx="82" cy="80" r="6" fill="#FFF5F9"/>
+  </g>
+  <circle cx="82" cy="80" r="54" fill="none" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <text x="158" y="44" font-size="11" font-weight="700" letter-spacing="2.5" fill="#DB2777">ON REPEAT ♡</text>
+
+  <g fill="#EC4899">
+    <rect class="bar"    x="424" y="30" width="5" height="16" rx="2.5"/>
+    <rect class="bar b2" x="433" y="30" width="5" height="16" rx="2.5"/>
+    <rect class="bar b3" x="442" y="30" width="5" height="16" rx="2.5"/>
+    <rect class="bar b4" x="451" y="30" width="5" height="16" rx="2.5"/>
+  </g>
+
+  <text x="158" y="76" font-size="22" font-weight="700" fill="#500724">Judul Lagu Kamu</text>
+  <text x="158" y="100" font-size="14" fill="#9D174D">Nama Artis</text>
+
+  <rect x="158" y="118" width="300" height="6" rx="3" fill="#FBCFE8"/>
+  <rect x="158" y="118" width="112" height="6" rx="3" fill="url(#pink)"/>
+  <circle cx="270" cy="121" r="7" fill="#EC4899" stroke="#FFFFFF" stroke-width="2.5"/>
+
+  <text x="158" y="144" font-size="10.5" fill="#BE185D">1:24</text>
+  <text x="458" y="144" font-size="10.5" fill="#BE185D" text-anchor="end">3:42</text>
+</svg>
