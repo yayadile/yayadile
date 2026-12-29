@@ -70,10 +70,10 @@
 
 <div align="center">
 
+<p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yayadile&layout=compact&bg_color=fff0f5&title_color=ec4899&text_color=831843&border_color=ffb6d9" />
 
 
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=yayadile&bg_color=fff0f5&hide_border=true" />
 </p>
 
