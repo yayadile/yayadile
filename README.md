@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <a href="https://music.youtube.com/watch?v=2FhtfFs-U5I&si=AudBNEqO0DHlehxb&drli=1">
+  <a href="https://music.youtube.com/watch?v=W_KYvfr3byE">
     <img src="./song-card.svg" alt="on repeat" width="495"/>
   </a>
 </p>
