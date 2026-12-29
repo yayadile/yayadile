@@ -37,6 +37,13 @@
     <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://www.last.fm/user/tiranissu">
+    <img src="https://lastfm.dedomil.workers.dev/tiranissu?spin&color=EC4899" alt="now playing" />
+  </a>
+</p>
+
 </h2>
 <h2 align="center"><em>Technologies</em></h2>
 
