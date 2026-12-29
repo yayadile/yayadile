@@ -39,8 +39,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.last.fm/user/tiranissu">
-    <img src="https://lastfm.dedomil.workers.dev/tiranissu?spin&color=EC4899" alt="now playing" />
+  <a href="https://music.youtube.com/watch?v=2FhtfFs-U5I&si=AudBNEqO0DHlehxb&drli=1">
+    <img src="./song-card.svg" alt="on repeat" width="495"/>
   </a>
 </p>
 
